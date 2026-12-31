@@ -55,3 +55,4 @@
 - [الجولة](https://northern.naifalduraywish.com/tour.html): مجسم الأرض من فوق
 - [رحلتك](https://northern.naifalduraywish.com/trip.html): خطة على مقاسك
 - [عن الدليل](https://northern.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور
+- [سياسة الموقع](https://northern.naifalduraywish.com/policy.html): موقع شخصي مستقل، والخصوصية، وطلب التصحيح أو الحذف
