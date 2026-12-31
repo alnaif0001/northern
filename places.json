@@ -1,0 +1,863 @@
+{
+ "city": "الحدود الشمالية",
+ "updated": "2026-12-31",
+ "source": "https://northern.naifalduraywish.com/",
+ "language": "ar",
+ "places": [
+  {
+   "id": "zubala",
+   "name": "زبالا",
+   "area": "جنوب رفحاء بنحو 25 كم",
+   "about": "سوق وماء على طريق الحاج",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B2%D8%A8%D8%A7%D9%84%D8%A7%20%D8%B1%D9%81%D8%AD%D8%A7%D8%A1",
+   "page": "https://northern.naifalduraywish.com/zubala.html",
+   "note": "موقع مكشوف في البر. لم نجد صفحة رسمية بساعات أو تذاكر."
+  },
+  {
+   "id": "thulaima",
+   "name": "بركة الثليماء",
+   "area": "شمال شرق رفحاء بنحو 13 إلى 17 كم",
+   "about": "دائرة من جص عمرها أكثر من ألف سنة",
+   "map": null,
+   "page": "https://northern.naifalduraywish.com/darb-zubaydah.html",
+   "note": "موقع أثري مسيّج، ولم نجد ساعات زيارة معلنة."
+  },
+  {
+   "id": "jumaima",
+   "name": "بركة الجميماء",
+   "area": "شرق رفحاء بنحو 10 إلى 14 كم",
+   "about": "مربع من حجر نقصده بالسؤال أول",
+   "map": null,
+   "page": "https://northern.naifalduraywish.com/darb-zubaydah.html",
+   "note": "موقع أثري مكشوف، ولم نجد ساعات زيارة معلنة."
+  },
+  {
+   "id": "al-qa",
+   "name": "برك القاع",
+   "area": "شمال الثليماء بنحو 15 إلى 17 كم",
+   "about": "تقرأ عنها هنا وما تروح لها",
+   "map": null,
+   "page": "https://northern.naifalduraywish.com/darb-zubaydah.html",
+   "note": "لم نجد ما يؤكد أن زيارتها متاحة للعامة."
+  },
+  {
+   "id": "shahuf",
+   "name": "بركة الشاحوف",
+   "area": "جنوب رفحاء بنحو 30 كم، على وادي الشاحوف",
+   "about": "محطة يقسمها الوادي نصفين",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%B1%D9%83%D8%A9%20%D8%A7%D9%84%D8%B4%D8%A7%D8%AD%D9%88%D9%81%20%D8%B1%D9%81%D8%AD%D8%A7%D8%A1",
+   "page": "https://northern.naifalduraywish.com/zubala.html",
+   "note": "موقع مكشوف، ولم نجد ساعات زيارة معلنة."
+  },
+  {
+   "id": "shihiyat",
+   "name": "أم العصافير والشيحيات",
+   "area": "جنوب رفحاء بنحو 50 كم وما بعدها",
+   "about": "الشقوق في كتب الرحالة",
+   "map": null,
+   "page": "https://northern.naifalduraywish.com/darb-zubaydah.html",
+   "note": "الشيحيات داخل محمية ملكية، فراجع شروط الدخول عند هيئة تطوير المحمية قبل الطلعة."
+  },
+  {
+   "id": "hamad",
+   "name": "بركتا الحمراء وحمد",
+   "area": "بين الشيحيات ولينة",
+   "about": "بركتان بينهما مسيرة ساعات",
+   "map": null,
+   "page": "https://northern.naifalduraywish.com/darb-zubaydah.html",
+   "note": "موقعان مكشوفان، ولم نجد ساعات زيارة معلنة."
+  },
+  {
+   "id": "ashshar",
+   "name": "بركة العشار",
+   "area": "في النفود، جنوب لينة بنحو 50 إلى 60 كم",
+   "about": "بركة بنصف ملعب وسط الرمل",
+   "map": null,
+   "page": "https://northern.naifalduraywish.com/darb-zubaydah.html",
+   "note": "داخل نطاق محمية الإمام تركي بن عبدالله الملكية. راجع شروط الدخول عند الهيئة قبل الطلعة."
+  },
+  {
+   "id": "araish",
+   "name": "العرائش والطريق المرصوف",
+   "area": "جنوب غرب العشار بنحو 20 كم",
+   "about": "رصفوا الرمل بالحجر قبل ألف سنة",
+   "map": null,
+   "page": "https://northern.naifalduraywish.com/darb-zubaydah.html",
+   "note": "داخل نطاق محمية ملكية. راجع شروط الدخول عند الهيئة."
+  },
+  {
+   "id": "linah",
+   "name": "قرية لينة وآبارها",
+   "area": "جنوب رفحاء بنحو 105 كم",
+   "about": "300 بئر في مكان واحد",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%84%D9%8A%D9%86%D8%A9%20%D8%B1%D9%81%D8%AD%D8%A7%D8%A1",
+   "page": "https://northern.naifalduraywish.com/linah.html",
+   "note": "القرية مفتوحة على الطريق، وتقام فيها فعاليات في الأعياد والشتاء."
+  },
+  {
+   "id": "qasr-linah",
+   "name": "قصر الملك عبدالعزيز في لينة",
+   "area": "وسط لينة",
+   "about": "مصمك مصغر في الشمال",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D9%85%D9%84%D9%83%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D9%84%D9%8A%D9%86%D8%A9",
+   "page": "https://northern.naifalduraywish.com/linah.html",
+   "note": "فُتح للزوار نحو 10 أيام في نوفمبر 2026 ضمن شتاء درب زبيدة. وباقي السنة لم نجد له ساعات ثابتة، فاسأل قبل ما تدخل."
+  },
+  {
+   "id": "souq-linah",
+   "name": "سوق لينة القديم",
+   "area": "وسط لينة",
+   "about": "ميناء بري قبل النفط",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D9%84%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85",
+   "page": "https://northern.naifalduraywish.com/linah.html",
+   "note": "مكشوف للزيارة، وأقيمت فيه فعاليات عيد الفطر 2025."
+  },
+  {
+   "id": "winter-camp",
+   "name": "شتاء درب زبيدة جنوب لينة",
+   "area": "محمية الإمام تركي بن عبدالله، جنوب لينة",
+   "about": "ليلة تحت سماء معتمة",
+   "map": null,
+   "page": "https://northern.naifalduraywish.com/darb-zubaydah-winter.html",
+   "note": "نشاط موسمي في الشتاء. الميدان كان يستقبل زواره في 1 ديسمبر 2026، والساعات من خبر 31 ديسمبر 2025."
+  },
+  {
+   "id": "luqa",
+   "name": "لوقة",
+   "area": "غرب رفحاء بنحو 100 كم",
+   "about": "أخت لينة اللي ما يعرفها أحد",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%84%D9%88%D9%82%D8%A9%20%D8%B1%D9%81%D8%AD%D8%A7%D8%A1",
+   "page": "https://northern.naifalduraywish.com/old-well-villages.html",
+   "note": "قرية مسكونة، وأطلالها مكشوفة. لم نجد ساعات زيارة."
+  },
+  {
+   "id": "cheetah-caves",
+   "name": "كهوف الفهود المحنطة",
+   "area": "شبكة كهوف لوقة، غرب رفحاء",
+   "about": "7 فهود حفظها الجفاف",
+   "map": null,
+   "page": "https://northern.naifalduraywish.com/mummified-cheetahs.html",
+   "note": "مواقع بحث علمي وليست مزارًا. لا يوجد ما يدل على فتحها للعامة."
+  },
+  {
+   "id": "umm-radma",
+   "name": "أم رضمة",
+   "area": "شرق محافظة رفحاء",
+   "about": "قرية أعطت اسمها للصخر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A3%D9%85%20%D8%B1%D8%B6%D9%85%D8%A9%20%D8%B1%D9%81%D8%AD%D8%A7%D8%A1",
+   "page": "https://northern.naifalduraywish.com/old-well-villages.html",
+   "note": "موقع مكشوف، ولم نجد ساعات زيارة."
+  },
+  {
+   "id": "umm-amara",
+   "name": "أم عمارة",
+   "area": "شرق رفحاء بنحو 95 كم",
+   "about": "50 بيتًا وما نعرف من سكنها",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A3%D9%85%20%D8%B9%D9%85%D8%A7%D8%B1%D8%A9%20%D8%B1%D9%81%D8%AD%D8%A7%D8%A1",
+   "page": "https://northern.naifalduraywish.com/old-well-villages.html",
+   "note": "موقع مكشوف، ولم نجد ساعات زيارة."
+  },
+  {
+   "id": "hidq-jinda",
+   "name": "حدق الجندة",
+   "area": "جنوب غرب رفحاء بنحو 50 كم",
+   "about": "منخفض كله آبار",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D8%AF%D9%82%20%D8%A7%D9%84%D8%AC%D9%86%D8%AF%D8%A9%20%D8%B1%D9%81%D8%AD%D8%A7%D8%A1",
+   "page": "https://northern.naifalduraywish.com/old-well-villages.html",
+   "note": "موقع مكشوف حسب خبر يوليو 2026."
+  },
+  {
+   "id": "souq-rafha",
+   "name": "سوق رفحاء القديم",
+   "area": "وسط رفحاء",
+   "about": "سوق مدينة كان اسمها خط الأنابيب",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%B1%D9%81%D8%AD%D8%A7%D8%A1%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85",
+   "page": "https://northern.naifalduraywish.com/rafha.html",
+   "note": "لم نجد ساعات عمل معلنة."
+  },
+  {
+   "id": "lilmadi-athar",
+   "name": "متحف للماضي أثر",
+   "area": "رفحاء",
+   "about": "3000 عملة في بيت واحد",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D9%84%D9%84%D9%85%D8%A7%D8%B6%D9%8A%20%D8%A3%D8%AB%D8%B1%20%D8%B1%D9%81%D8%AD%D8%A7%D8%A1",
+   "page": "https://northern.naifalduraywish.com/rafha.html",
+   "note": "يستقبل الزوار حسب خبر واس في يوليو 2026، بدون ساعات معلنة."
+  },
+  {
+   "id": "mamsha-rafha",
+   "name": "ممر المشاة في رفحاء",
+   "area": "رفحاء، على طريق الشمال الدولي",
+   "about": "فك رجلك بعد طريق طويل",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%85%D8%B4%D9%89%20%D8%B7%D8%B1%D9%8A%D9%82%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%20%D8%B1%D9%81%D8%AD%D8%A7%D8%A1",
+   "page": "https://northern.naifalduraywish.com/rafha.html",
+   "note": "حديقة عامة مفتوحة حسب خبر واس في سبتمبر 2023، وخبر يونيو 2026 يؤكد استمرار تطوير مماشي المدينة."
+  },
+  {
+   "id": "wadi-arar",
+   "name": "وادي عرعر",
+   "area": "يعبر مدينة عرعر",
+   "about": "الوادي اللي سمّى المدينة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%88%D8%A7%D8%AF%D9%8A%20%D8%B9%D8%B1%D8%B9%D8%B1%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/arar.html",
+   "note": "مكان طبيعي مفتوح داخل المدينة وحولها."
+  },
+  {
+   "id": "badana",
+   "name": "وادي بدنة",
+   "area": "غرب عرعر بنحو 20 كم",
+   "about": "الاسم الذي سبق عرعر",
+   "map": null,
+   "page": "https://northern.naifalduraywish.com/arar.html",
+   "note": "مواقع أثرية مكشوفة في الوادي، ولم نجد ما يؤكد تجهيزها للزوار."
+  },
+  {
+   "id": "tapline-arar",
+   "name": "محطة التابلاين في عرعر",
+   "area": "عرعر (بدنة قديمًا)",
+   "about": "المدينة كانت غرفة ضخ",
+   "map": null,
+   "page": "https://northern.naifalduraywish.com/tapline-stations.html",
+   "note": "الموقع مسجل تراثًا صناعيًا، ولم نجد ما يؤكد فتح المحطة للزيارة."
+  },
+  {
+   "id": "saud-palace",
+   "name": "قصر الإمارة القديم في عرعر",
+   "area": "وسط عرعر",
+   "about": "قصر حجر في مدينة ولدت من أنبوب",
+   "map": null,
+   "page": "https://northern.naifalduraywish.com/arar.html",
+   "note": "رُمم من الداخل والخارج، ولم نجد ما يؤكد فتحه للزوار."
+  },
+  {
+   "id": "northern-museum",
+   "name": "متحف الحدود الشمالية",
+   "area": "عرعر",
+   "about": "6 قاعات قبل ما تطلع البر",
+   "map": null,
+   "page": "https://northern.naifalduraywish.com/arar.html",
+   "note": "لم نجد ساعات عمل معلنة في 2026، ولم نؤكد أنه يستقبل الزوار حاليًا."
+  },
+  {
+   "id": "arar-market",
+   "name": "السوق الشعبي في عرعر",
+   "area": "عرعر",
+   "about": "44 دكانًا للحرفيات",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/arar.html",
+   "note": "يعمل طول السنة حسب خبر يناير 2026، ولم تُذكر الساعات."
+  },
+  {
+   "id": "flower-garden",
+   "name": "حديقة الزهور في عرعر",
+   "area": "عرعر",
+   "about": "350 ألف زهرة على حدود الصحراء",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D8%AF%D9%8A%D9%82%D8%A9%20%D8%A7%D9%84%D8%B2%D9%87%D9%88%D8%B1%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/arar.html",
+   "note": "مفتوحة على مدار العام حسب خبر واس في يونيو 2025."
+  },
+  {
+   "id": "duwaid",
+   "name": "الدويد وسوق المشاهدة",
+   "area": "جنوب شرق العويقيلة بنحو 20 كم",
+   "about": "سوق وصل له تجار المشهد",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%AF%D9%88%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B9%D9%88%D9%8A%D9%82%D9%8A%D9%84%D8%A9",
+   "page": "https://northern.naifalduraywish.com/old-well-villages.html",
+   "note": "القرية على مسافة قصيرة من الطريق الدولي بين العويقيلة ورفحاء. لم نجد ساعات زيارة."
+  },
+  {
+   "id": "duwaid-airstrip",
+   "name": "مدرج الدويد",
+   "area": "الدويد، محافظة العويقيلة",
+   "about": "مطار على شكل حرف Y",
+   "map": null,
+   "page": "https://northern.naifalduraywish.com/old-well-villages.html",
+   "note": "مدرج قديم مغلق. لم نجد ما يؤكد السماح بالدخول إليه."
+  },
+  {
+   "id": "duqara",
+   "name": "قصر دوقرة",
+   "area": "جنوب غرب طريف بنحو 40 كم",
+   "about": "قصر من حجر البراكين",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%AF%D9%88%D9%82%D8%B1%D8%A9%20%D8%B7%D8%B1%D9%8A%D9%81",
+   "page": "https://northern.naifalduraywish.com/turaif.html",
+   "note": "لم نجد ساعات زيارة ولا ما يؤكد وجود خدمات في الموقع."
+  },
+  {
+   "id": "aqran",
+   "name": "جبل أقرن",
+   "area": "جنوب غرب طريف بنحو 40 كم",
+   "about": "جبل برأسين جنب القصر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D9%84%20%D8%A3%D9%82%D8%B1%D9%86%20%D8%B7%D8%B1%D9%8A%D9%81",
+   "page": "https://northern.naifalduraywish.com/turaif.html",
+   "note": "مكان طبيعي مكشوف، بلا خدمات معروفة."
+  },
+  {
+   "id": "umm-waal",
+   "name": "أم وعال",
+   "area": "شرق طريف بنحو 25 كم",
+   "about": "جبل وقاع ماء وصيد راح",
+   "map": null,
+   "page": "https://northern.naifalduraywish.com/turaif.html",
+   "note": "مكان بري. لم نجد ما يؤكد تجهيزه للزوار."
+  },
+  {
+   "id": "qaru-turaif",
+   "name": "قرو طريف",
+   "area": "طريف",
+   "about": "حوض ماء جمع البادية",
+   "map": null,
+   "page": "https://northern.naifalduraywish.com/turaif.html",
+   "note": "لم نجد ما يحدد حالته اليوم أو يؤكد تجهيزه للزوار."
+  },
+  {
+   "id": "basta-turaif",
+   "name": "سوق البسطة في طريف",
+   "area": "وسط طريف",
+   "about": "سوق من أيام الشركة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%A8%D8%B3%D8%B7%D8%A9%20%D8%B7%D8%B1%D9%8A%D9%81",
+   "page": "https://northern.naifalduraywish.com/turaif.html",
+   "note": "لم نجد ساعات عمل معلنة."
+  },
+  {
+   "id": "waad",
+   "name": "مدينة وعد الشمال",
+   "area": "محافظة طريف",
+   "about": "اقتصاد المنطقة الجديد",
+   "map": null,
+   "page": "https://northern.naifalduraywish.com/turaif.html",
+   "note": "منطقة صناعية. لم نجد برنامج زيارة معلنًا للأفراد."
+  },
+  {
+   "id": "c-souq-shaabi",
+   "name": "السوق الشعبي للأسر المنتجة",
+   "area": "عرعر",
+   "about": "44 دكانًا على طراز البناء الشمالي، والبائعات فيه نساء من أهل المنطقة. تلقى السمن والأكلات الشعبية جنب السدو والتطريز، ويزحم في نهاية الأسبوع والمناسبات.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-souq-faqa",
+   "name": "سوق الفقع",
+   "area": "عرعر",
+   "about": "سوق موسمي. البيع بالمزاد والدلّال، والأغلى الخلاسي الأحمر الغامق، وعنده الزبيدي الأبيض، والجباء أرخصها. في مارس 2023 كان كيس 10 كيلو بين 800 و1500 ريال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D9%81%D9%82%D8%B9%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "موسمي، يخف بنهاية مارس تقريبًا حسب خبر 2023. اسأل عن مكانه وموسم السنة قبل ما تروح"
+  },
+  {
+   "id": "c-qasr",
+   "name": "مطعم القصر",
+   "area": "حي الناصرية، عرعر",
+   "about": "صحون مشاوي مشكلة تكفي جماعة، ولو ما اتفقتوا ففيه ريش خروف وهامور مشوي وشيش طاووق. قيّمه أكثر من 1300 شخص بمتوسط 4.0، ويوصّل عن طريق هنقرستيشن.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%82%D8%B5%D8%B1%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "d-linah",
+   "name": "أكل الأسر في سوق لينة التاريخي",
+   "area": "قرية لينة، جنوب رفحاء",
+   "about": "في فعاليات شتاء درب زبيدة صفّت نساء لينة وما حولها أكثر من 14 ركنًا للأكلات الشعبية والمنتجات. وحولها سدو وخوص ومقاه.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D9%84%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "وقت الفعاليات الشتوية فقط. آخر تفاصيل قريناها عن الأركان من يناير 2023، فتأكد قبل ما تروح"
+  },
+  {
+   "id": "d-ragheef",
+   "name": "رغيف وسمنة",
+   "area": "مدينة رفحاء",
+   "about": "المخبز اللي ترجع له لأكلات البيت: حنيني بالتمر والسمن، ورغفان رقيقة بالعسل، وجمرية بالسمسم. وعنده مقشوش حايلي محشي جبن.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%BA%D9%8A%D9%81%20%D9%88%D8%B3%D9%85%D9%86%D8%A9%20%D8%B1%D9%81%D8%AD%D8%A7%D8%A1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-baleegh",
+   "name": "بليغ",
+   "area": "طريق الملك سعود، المساعدية الشرقية، عرعر",
+   "about": "قهوته التركية موزونة وجلسته هادية، ومعها بقلاوة وهريسة. انتبه: زوار ذكروا إن الجلسة محددة 40 دقيقة وفيها حد أدنى للطلب.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%84%D9%8A%D8%BA%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "d-canteen",
+   "name": "كانتين 1950",
+   "area": "مدينة طريف",
+   "about": "مناقيش زعتر وحلوم بالبيستو وباذنجان مشوي، ومعها بريوش بالبيض وقهوة. اختره إذا تبي فطور وقهوة في مكان واحد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%A7%D9%86%D8%AA%D9%8A%D9%86%201950%20%D8%B7%D8%B1%D9%8A%D9%81",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-souq-samn",
+   "name": "سوق السمن",
+   "area": "عرعر",
+   "about": "أخذ اسمه قبل نحو 70 سنة لما كان السمن يغرقه، وكان ينباع فيه التمر والأقط والرز العراقي. اليوم أغلب دكاكينه خيام وأواني للبر، والسمن نفسه تلقاه عند كبيرات السن في السوق الشعبي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B3%D9%85%D9%86%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-bharat",
+   "name": "مطعم بهارات",
+   "area": "طريق الأمير ماجد بن عبدالعزيز، المباركية، عرعر",
+   "about": "هندي، ومن أكثر مطاعم المدينة تقييمًا: 4.8 من أكثر من 1500 تقييم حسب دليل 2026. فيه جلسات داخل وبرّا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D9%87%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-noorseen",
+   "name": "نورسين",
+   "area": "شارع الأمير نايف بن عبدالعزيز، المساعدية، عرعر",
+   "about": "هندي في المساعدية، وتقييماته فوق 1800 بمتوسط 4.3. البرياني هو طلب الزباين المعتادين حسب الدليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Noorseen%20Arar",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-akalil",
+   "name": "مطعم أكاليل",
+   "area": "حي الجوهرة، عرعر",
+   "about": "للعزيمة اللي تبيها أرتب شوي، فالدليل يصنفه مطعمًا راقيًا. متوسطه 4.6 من أكثر من 1500 تقييم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A3%D9%83%D8%A7%D9%84%D9%8A%D9%84%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-romansiah",
+   "name": "الرومانسية",
+   "area": "الشارع الأصفر، المحمدية، عرعر",
+   "about": "فرع السلسلة السعودية المعروفة في عرعر، رز ومشويات. متوسطه 4.1 من نحو 1500 تقييم، ويناسب العيال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D9%88%D9%85%D8%A7%D9%86%D8%B3%D9%8A%D8%A9%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-mawqid-hatem",
+   "name": "مطاعم ومطابخ موقد حاتم",
+   "area": "طريق الملك عبدالله، الصالحية، عرعر",
+   "about": "مطبخ ومطعم عربي على طريق الملك عبدالله. ما لقينا قائمته منشورة، ومتوسطه 4.1 من 54 تقييمًا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%A7%D8%B9%D9%85%20%D9%88%D9%85%D8%B7%D8%A7%D8%A8%D8%AE%20%D9%85%D9%88%D9%82%D8%AF%20%D8%AD%D8%A7%D8%AA%D9%85%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-qarya-shaabiya",
+   "name": "مطبخ القرية الشعبية",
+   "area": "عرعر، العنوان المسجل شارع ينبع",
+   "about": "شغله الولائم أكثر من الطاولة: طبخ ذبائح وبوفيهات مفتوحة. ينفعك إذا كنتم جماعة، واتفق معه قبل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%A8%D8%AE%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-kabsat-dahha",
+   "name": "كبسة الدحة",
+   "area": "طريق الملك سعود، المساعدية الشرقية، عرعر",
+   "about": "محل كبسة على طريق الملك سعود، واسمه من الدحة. تقييماته 12 فقط بمتوسط 3.9، وما وجدنا قائمته منشورة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%A8%D8%B3%D8%A9%20%D8%A7%D9%84%D8%AF%D8%AD%D8%A9%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-walimat-hashi",
+   "name": "مطعم وليمة حاشي",
+   "area": "حي الملك عبدالعزيز، جهة أرض الحرس الوطني، عرعر",
+   "about": "الحاشي في اسمه، والدليل ما يفصّل القائمة، فاسأل قبل ما تروح. تقييماته 10 فقط.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%88%D9%84%D9%8A%D9%85%D8%A9%20%D8%AD%D8%A7%D8%B4%D9%8A%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-mazaya",
+   "name": "مزايا",
+   "area": "حي الروضة، عرعر",
+   "about": "بحري وهندي في مكان واحد. متوسطه 4.4 من أكثر من 400 تقييم، وفيه جلسات تناسب الكراسي المتحركة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Mazaya%20Arar",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-fisheries",
+   "name": "أربيان فيشريز (Arebian Fisheries)",
+   "area": "طريق الملك فيصل، الناصرية، عرعر",
+   "about": "سمك، ومعه شاورما وفلافل لمن ما يحب البحر. الدليل يسجله بالإنجليزي بهالإملاء، وما وجدنا اسمه العربي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Arebian%20Fisheries%20Arar",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-deir-zor",
+   "name": "مطعم دير الزور",
+   "area": "طريق الأمير فهد بن جلوي، النسيم، عرعر",
+   "about": "محل مشويات في النسيم. متوسطه 4.4 من 12 تقييمًا، والدليل ما يذكر قائمته.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%AF%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B2%D9%88%D8%B1%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-fotoor-tabiee",
+   "name": "فطور طبيعي",
+   "area": "طريق الملك عبدالعزيز، المساعدية الشرقية، عرعر",
+   "about": "محل فطور باسمه الصريح. متوسطه 4.8 من 32 تقييمًا، والدليل ما يذكر أصنافه.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D8%B7%D9%88%D8%B1%20%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-shabati",
+   "name": "شباتي وأكثر",
+   "area": "طريق الملك سعود، المساعدية، عرعر",
+   "about": "خبز الشباتي في اسمه، والدليل يصنفه محل فطور. متوسطه 4.5 من 17 تقييمًا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A8%D8%A7%D8%AA%D9%8A%20%D9%88%D8%A3%D9%83%D8%AB%D8%B1%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-jubna-labna",
+   "name": "جبنة ولبنة",
+   "area": "طريق الملك خالد، حي الريان، عرعر",
+   "about": "الجبن واللبنة هم أساس المكان حسب الدليل، فالأقرب له الفطور. ما لقينا له تقييمات ولا قائمة منشورة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D9%86%D8%A9%20%D9%88%D9%84%D8%A8%D9%86%D8%A9%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-layali-shawarma",
+   "name": "شاورما ليالي عرعر",
+   "area": "حي الروضة، عرعر",
+   "about": "الشطة الحارة هي اللي يذكرها الزوار أول شي. الآراء على الباقي متفاوتة، منهم من اشتكى من بطاطس باردة وطلب ناقص.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%A7%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%B9%D8%B1%D8%B9%D8%B1%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-akher-laffa",
+   "name": "آخر لفة",
+   "area": "طريق الملك سعود، المساعدية الشرقية، عرعر",
+   "about": "شاورما وبرجر لعشاء سريع. متوسطه 4.0 من 131 تقييمًا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%AE%D8%B1%20%D9%84%D9%81%D8%A9%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-waqt-sehha",
+   "name": "وقت الصحة",
+   "area": "حي الربوة، عرعر",
+   "about": "للي ماشي على نظام: أكل صحي، والسلمون أكثر طبق مدحوه. بعض الزوار شافوا السعر عالي على حجم الطبق.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%88%D9%82%D8%AA%20%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-deira",
+   "name": "مطعم ديرة",
+   "area": "طريق الملك عبدالعزيز، العزيزية، عرعر",
+   "about": "رز ومشويات وسلطات على طريق الملك عبدالعزيز. متوسطه 3.8 من 96 تقييمًا، يعني عادي ويمشي الحال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Deira%20Restaurant%20Arar",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-coffee-lab",
+   "name": "كوفي لاب",
+   "area": "حي النصر، عرعر",
+   "about": "القهوة أكثر ما مدحه الزوار، ومعها تيراميسو وتشيز كيك. متوسطه 4.3، والملاحظة المتكررة إن السعر عالي على حجم الكوب.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Coffee%20Lab%20Arar",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-brownbird",
+   "name": "براون بيرد",
+   "area": "المساعدية، وله فرع في النسيم، عرعر",
+   "about": "محمصة ومقهى مع بعض. متوسطه 4.5 من 223 تقييمًا لفرع المساعدية، والدليل يسجله باسمين: Brown Beard وبراون بيرد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Brownbird%20Cafe%20Arar",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-sadu",
+   "name": "سدو",
+   "area": "الصالحية، عرعر",
+   "about": "مقهى باسم نسيج السدو اللي تشوفه في السوق الشعبي. متوسطه 4.4 من 147 تقييمًا، وما وجدنا قائمته منشورة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D8%AF%D9%88%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-brownies",
+   "name": "براونيز لاونج",
+   "area": "طريق الأمير ماجد بن عبدالعزيز، الجوهرة، عرعر",
+   "about": "البراونيز بأكثر من نكهة، وحوله كيك وتارت فواكه وشاي وقهوة. متوسطه 4.3 من 254 تقييمًا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%B1%D8%A7%D9%88%D9%86%D9%8A%D8%B2%20%D9%84%D8%A7%D9%88%D9%86%D8%AC%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-trivali",
+   "name": "تريفالي كوفي",
+   "area": "شارع الأمير عبدالمجيد، المباركية، عرعر",
+   "about": "مقهى في المباركية، قهوة ومعها معجنات. متوسطه 4.4 من 99 تقييمًا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Trivali%20Coffee%20Arar",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-tobaz",
+   "name": "توباز",
+   "area": "طريق الملك سعود، المساعدية الشرقية، عرعر",
+   "about": "مطعم ومقهى في جلسة وحدة، يناسب لما نصكم جوعان ونصكم يبي قهوة بس. الآراء متوسطة، 3.6 من 679 تقييمًا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Tobaz%20Arar",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-qafiya",
+   "name": "قافية لاونج",
+   "area": "طريق الأمير ماجد بن عبدالعزيز، المباركية، عرعر",
+   "about": "جلسة لاونج على طريق الأمير ماجد، وعنوانه المسجل هو نفس عنوان مطعم بهارات، فتقدر تتعشى وتكمل عنده. متوسطه 4.0 من 239 تقييمًا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%A7%D9%81%D9%8A%D8%A9%20%D9%84%D8%A7%D9%88%D9%86%D8%AC%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-beit-kunafa",
+   "name": "بيت الكنافة وخلية",
+   "area": "طريق الملك عبدالله، الصالحية، عرعر",
+   "about": "كنافة على طريق الملك عبدالله. متوسطه 4.8، بس من 7 تقييمات فقط.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D9%83%D9%86%D8%A7%D9%81%D8%A9%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-luqaimat-ranoosh",
+   "name": "لقيمات رنوش",
+   "area": "الصالحية، عرعر",
+   "about": "وقفة حلا للقيمات في الصالحية. متوسطه 4.4 من 45 تقييمًا، وعنده موقف مهيأ للكراسي المتحركة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%84%D9%82%D9%8A%D9%85%D8%A7%D8%AA%20%D8%B1%D9%86%D9%88%D8%B4%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "c-saj-bakery",
+   "name": "مخبز صاج",
+   "area": "الصالحية، وله موقع ثاني في الياسمين، عرعر",
+   "about": "مخبز حي له أكثر من موقع في عرعر. الدليل ما يذكر أصنافه، وتقييماته قليلة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AE%D8%A8%D8%B2%20%D8%B5%D8%A7%D8%AC%20%D8%B9%D8%B1%D8%B9%D8%B1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "d-thawd",
+   "name": "الذود",
+   "area": "مدينة رفحاء",
+   "about": "مطبخ رز ولحم على الطريقة السعودية: مضغوط عادي وحار، ومكموت، وكبسة. وعنده مقلوبة دجاج ومرق يُطلب لحاله.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B0%D9%88%D8%AF%20%D8%B1%D9%81%D8%AD%D8%A7%D8%A1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "d-janoub",
+   "name": "مطعم أكلات الجنوب",
+   "area": "مدينة رفحاء",
+   "about": "فطور على أصوله: فول وقلابة وعدس على الحجر وكبدة غنم. والمعصوب الملكي ينزل بالموز والقشطة والعسل والتمر، والفتة بالسمن والعسل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A3%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%20%D8%B1%D9%81%D8%AD%D8%A7%D8%A1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "d-karmal",
+   "name": "مطعم كرمال",
+   "area": "مدينة رفحاء",
+   "about": "قائمته طويلة تناسب اللي ما يتفقون على أكلة. فيها فخارات تدخل الفرن، ومشاوي على الفحم، ومحاشي وكبسات وسمك، والفطور موجود.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%83%D8%B1%D9%85%D8%A7%D9%84%20%D8%B1%D9%81%D8%AD%D8%A7%D8%A1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "d-galaxy",
+   "name": "مطاعم ومطابخ جالكسي",
+   "area": "مدينة رفحاء",
+   "about": "مندي لحم، وبرمة تنطبخ في الفخار، ومقلوبة باللحم أو الدجاج. ومعها إيدامات زي الملوخية، وتختم بكنافة بالقشطة من نفس المطبخ.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%A7%D8%B9%D9%85%20%D9%88%D9%85%D8%B7%D8%A7%D8%A8%D8%AE%20%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A%20%D8%B1%D9%81%D8%AD%D8%A7%D8%A1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "d-tayyibat",
+   "name": "مشويات طيبات الشمال",
+   "area": "مدينة رفحاء",
+   "about": "مشاوي فحم تطلبها بالنفر أو بالكيلو. اسأل عن أوصال النعيمي، وجرّب صينية الحميس من الفرن.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B4%D9%88%D9%8A%D8%A7%D8%AA%20%D8%B7%D9%8A%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%20%D8%B1%D9%81%D8%AD%D8%A7%D8%A1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "d-hanay",
+   "name": "بيت هناي",
+   "area": "مدينة رفحاء",
+   "about": "كبسة حائل ومقلوبة وداوود باشا في نفس القائمة مع برياني وتكا ماسالا وباستا. ينفع لعائلة كل واحد فيها يبي بلد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D8%AA%20%D9%87%D9%86%D8%A7%D9%8A%20%D8%B1%D9%81%D8%AD%D8%A7%D8%A1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "d-fagaa-rafha",
+   "name": "مباسط الفقع في رفحاء",
+   "area": "محافظة رفحاء",
+   "about": "في موسمه يوصل الفقع من البراري القريبة كل يوم، وينباع بالكرتون. تقرير سبق من يناير 2024 قال إن البضاعة تخلص قبل أذان المغرب، وإن الزبيدي أغلى الأنواع.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D9%81%D9%82%D8%B9%20%D8%B1%D9%81%D8%AD%D8%A7%D8%A1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "في موسم الفقع فقط. بكّر، والأسعار تتغير كل يوم"
+  },
+  {
+   "id": "d-mizaj",
+   "name": "مزاج مغربي",
+   "area": "مدينة طريف",
+   "about": "شاي مغربي حار، وتلقاه مثلجًا بعد. والباقي قهوة تركية ولاتيه وماتشا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%A7%D8%AC%20%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%20%D8%B7%D8%B1%D9%8A%D9%81",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "d-hammouda",
+   "name": "حمودة",
+   "area": "طريق الملك عبدالعزيز، طريف",
+   "about": "فلافل وفول وحمص ومتبل، ومعها لبنة بالزعتر وقشطة بالمربى. فطور خفيف قبل ما تمشي في طريقك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%AD%D9%85%D9%88%D8%AF%D8%A9%20%D8%B7%D8%B1%D9%8A%D9%81",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "5 صباحًا إلى منتصف الليل حسب دليل نوفمبر 2026، وفي نفس الصفحة خانة الدوام فاضية"
+  },
+  {
+   "id": "d-coldcup",
+   "name": "كولد كوب",
+   "area": "حي الفيصلية، طريف",
+   "about": "عنده جلسات خارجية، والزوار يذكرون كيكة الزعفران والرد فلفت والقهوة الباردة. صفحته في الدليل تقول إنه يفتح من 6 الصبح إلى 3 الليل، فينفع محطة لمن وصل متأخر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Cold%20Cup%20Cafe%20%D8%B7%D8%B1%D9%8A%D9%81",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "يوميًا 6 صباحًا إلى 3 فجرًا حسب دليل نوفمبر 2026"
+  },
+  {
+   "id": "d-madhaq",
+   "name": "مذاق السعادة",
+   "area": "حي سلطانة، طريف",
+   "about": "قهوة سوداء وكيكة تحمل اسم المحل يوصي بها واحد من زبائنه. ما يفتح إلا العصر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B0%D8%A7%D9%82%20%D8%A7%D9%84%D8%B3%D8%B9%D8%A7%D8%AF%D8%A9%20%D8%B7%D8%B1%D9%8A%D9%81",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "4 عصرًا إلى 2 فجرًا حسب دليل أكتوبر 2026"
+  },
+  {
+   "id": "d-hamada",
+   "name": "بوفية فلافل حماده",
+   "area": "طريق عثمان بن عفان، طريف",
+   "about": "بوفية بسيطة مفتوحة 24 ساعة حسب الدليل، والناس تروح لها للفطور وتاخذ معها.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%88%D9%81%D9%8A%D8%A9%20%D9%81%D9%84%D8%A7%D9%81%D9%84%20%D8%AD%D9%85%D8%A7%D8%AF%D9%87%20%D8%B7%D8%B1%D9%8A%D9%81",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "24 ساعة حسب دليل نوفمبر 2026"
+  },
+  {
+   "id": "d-fawwal",
+   "name": "فوال الطائف",
+   "area": "مدينة رفحاء",
+   "about": "اطلب العدس بالبيض على الحجر، أو مقلقل اللحم بالحمص. وبعدها معصوب مشكل بالقشطة والعسل والموز، أو مطبق مالح.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D9%88%D8%A7%D9%84%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81%20%D8%B1%D9%81%D8%AD%D8%A7%D8%A1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "d-lamar",
+   "name": "خلية لمار",
+   "area": "مدينة رفحاء",
+   "about": "خلية نحل طرية محشية تجي صغيرة أو كبيرة، وبلح الشام عندهم ينشوى. ومعها سمبوسة جبن أو دجاج لمن يبي مالح.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AE%D9%84%D9%8A%D8%A9%20%D9%84%D9%85%D8%A7%D8%B1%20%D8%B1%D9%81%D8%AD%D8%A7%D8%A1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "d-delizia",
+   "name": "دليزيا",
+   "area": "طريق عمر بن الخطاب، رفحاء",
+   "about": "محل بيتزا يسهر إلى الفجر، والناس يذكرون بيتزا الدجاج والكمأة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Delizia%20%D8%B1%D9%81%D8%AD%D8%A7%D8%A1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "4 عصرًا إلى 4 فجرًا، والأربعاء مغلق، حسب دليل نوفمبر 2026"
+  },
+  {
+   "id": "d-khaliya",
+   "name": "توقيت الخلية",
+   "area": "مدينة طريف",
+   "about": "قائمته قصيرة وكلها خلية: كلاسيك وقرفة وبيكان بصوص أبيض. ومعها أم علي بالحليب والمكسرات.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AA%D9%88%D9%82%D9%8A%D8%AA%20%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%A9%20%D8%B7%D8%B1%D9%8A%D9%81",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "d-trip",
+   "name": "تريب كافيه",
+   "area": "شارع الأمير نايف بن عبدالعزيز، طريف",
+   "about": "الزوار يمدحون البودينق والقهوة، والدليل يقول إنه مفتوح 24 ساعة. ينفع سائق آخر الليل قبل الطريق.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Trip%20Cafe%20%D8%B7%D8%B1%D9%8A%D9%81",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "24 ساعة حسب دليل نوفمبر 2026"
+  },
+  {
+   "id": "d-fagaa-turaif",
+   "name": "فقع طريف",
+   "area": "أسواق محافظة طريف",
+   "about": "في أواخر ديسمبر 2026 بدأت أسواق المحافظة تستقبل أول الفقع بكميات قليلة. تلقى نوعين: الخلاسي ولونه يميل للبني، والزبيدي وهو أبيض وأكبر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%B7%D8%B1%D9%8A%D9%81",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "في موسم الفقع فقط، والتقرير ما سمّى سوقًا بعينه"
+  },
+  {
+   "id": "d-shahi-nar",
+   "name": "شهي نار 2",
+   "area": "طريق مكة المكرمة، طريف",
+   "about": "البروست هو اللي يمدحه الناس هنا، ومعه الصوصات. زحمته واضحة، وواحد كتب إنه يحتاج طباخًا ثانيًا، فاطلب بدري.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D9%87%D9%8A%20%D9%86%D8%A7%D8%B1%202%20%D8%B7%D8%B1%D9%8A%D9%81",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "12 ظهرًا إلى 3 فجرًا، والجمعة من 1 ظهرًا، حسب دليل نوفمبر 2026"
+  },
+  {
+   "id": "d-hali",
+   "name": "حالي وحلو",
+   "area": "مدينة طريف",
+   "about": "لقيمات محشية جبن، وبلح شام تختاره مشوي أو مقلي. خذ علبة مشكلة فيها زنود القشطة والبسبوسة إذا كنت معزوم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D8%A7%D9%84%D9%8A%20%D9%88%D8%AD%D9%84%D9%88%20%D8%B7%D8%B1%D9%8A%D9%81",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "d-nar-nakha",
+   "name": "نار ونكهة للمشاوي",
+   "area": "مدينة طريف",
+   "about": "كباب غنم على الفحم، وعنده الكباب العراقي لمن يحبه. وقبل المشاوي متبل وفتوش وتبولة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%86%D8%A7%D8%B1%20%D9%88%D9%86%D9%83%D9%87%D8%A9%20%D9%84%D9%84%D9%85%D8%B4%D8%A7%D9%88%D9%8A%20%D8%B7%D8%B1%D9%8A%D9%81",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "d-diwaniya",
+   "name": "ديوانية الديرة",
+   "area": "مدينة رفحاء",
+   "about": "قهوة سعودية وسحلب حار، وخلطة شاي باسم الديرة. العيال لهم الكريب والوافل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D9%8A%D9%88%D8%A7%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AF%D9%8A%D8%B1%D8%A9%20%D8%B1%D9%81%D8%AD%D8%A7%D8%A1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  },
+  {
+   "id": "d-kunafa",
+   "name": "كنافة وكيف",
+   "area": "مدينة رفحاء",
+   "about": "كنافة بالجبن أو بنص جبن ونص قشطة، والميني منها ينفع للمشاركة. وجنبها فنجال قهوة عربية يخفف السكر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%86%D8%A7%D9%81%D8%A9%20%D9%88%D9%83%D9%8A%D9%81%20%D8%B1%D9%81%D8%AD%D8%A7%D8%A1",
+   "page": "https://northern.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فتأكد قبل ما تروح."
+  }
+ ]
+}

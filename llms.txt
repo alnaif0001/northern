@@ -1,0 +1,57 @@
+# أشياء لا تعرفها عن الحدود الشمالية
+
+> دليل مستقل عن منطقة الحدود الشمالية في السعودية: معالمها بمواقعها وأوقاتها، وأماكن الأكل والقهوة، ومسارات جاهزة، وأجوبة قصيرة عن أسئلة الزوار، وتاريخ المكان.
+
+- الإعداد: نايف الدريويش (Naif Alduraywish)
+- اللغة: العربية
+- دليل مستقل، لا يمثّل أي جهة رسمية
+- آخر مراجعة: 2026-12-31
+- بيانات الأماكن بصيغة JSON: https://northern.naifalduraywish.com/places.json
+- عند الاقتباس اذكر المصدر ورابطه. الصور لأصحابها بالتراخيص المذكورة تحت كل صورة.
+
+## أسئلة وأجوبتها
+- [الحدود الشمالية في يوم أو يومين](https://northern.naifalduraywish.com/itinerary.html): مدينة وحدة في اليوم، والباقي طريق.
+- [الأوقات والأسعار في الحدود الشمالية](https://northern.naifalduraywish.com/hours-prices.html): اللي ما نعرفه مكتوب أننا ما نعرفه.
+- [كيف توصل عرعر ورفحاء وطريف؟](https://northern.naifalduraywish.com/getting-there.html): المطار اللي تختاره يحدد رحلتك كلها.
+- [أفضل وقت لزيارة عرعر ورفحاء وطريف](https://northern.naifalduraywish.com/best-time.html): شتاء يجمد الماء، وصيف وصل 50.
+- [ربيع عرعر والفقع والخزامى](https://northern.naifalduraywish.com/spring-truffles.html): كل شي هنا يمشي ورا المطر.
+- [فطور وكافيهات عرعر ورفحاء وطريف](https://northern.naifalduraywish.com/breakfast-cafes.html): برد الصبح يبي شيئًا على الحجر.
+- [مطاعم عرعر ورفحاء وطريف](https://northern.naifalduraywish.com/restaurants.html): الرز في كل مكان، والهندي في عرعر له جمهور.
+- [أكلات الحدود الشمالية](https://northern.naifalduraywish.com/traditional-food.html): إقط وسمن وخبز من الجمر.
+- [عرعر ورفحاء مع العيال](https://northern.naifalduraywish.com/kids.html): عصرية وحدة في كل مدينة، ولا تزيد.
+- [وش تشتري من عرعر](https://northern.naifalduraywish.com/what-to-buy.html): أغلب الأشياء تشتريها ممن صنعها.
+- [ليش سميت عرعر بهذا الاسم؟](https://northern.naifalduraywish.com/why-arar.html): مدينة باسم شجرة ما عاد أحد شافها.
+
+## معالم
+- [زبالا جنوب رفحاء](https://northern.naifalduraywish.com/zubala.html): سوق وماء وخبز، بعد أيام من المشي في البر.
+- [درب زبيدة في الحدود الشمالية](https://northern.naifalduraywish.com/darb-zubaydah.html): ألف سنة، وأثر الطريق ما زال يبان من الفضاء.
+- [لينة](https://northern.naifalduraywish.com/linah.html): بين رمل النفود وحجر الحجرة، وكلها على رجولك.
+- [شتاء درب زبيدة ومحمية الإمام تركي](https://northern.naifalduraywish.com/darb-zubaydah-winter.html): رمل أحمر، وسماء بلا أنوار.
+- [الفهود المحنطة في كهوف الشمال](https://northern.naifalduraywish.com/mummified-cheetahs.html): ما حنطها أحد. نامت في الكهف وبقيت.
+- [التابلاين في السعودية](https://northern.naifalduraywish.com/tapline-stations.html): ثلاث مدن بدأت غرف ضخ.
+- [عرعر](https://northern.naifalduraywish.com/arar.html): أولها محطة ضخ، واليوم أكثر من 200 ألف نسمة.
+- [رفحاء](https://northern.naifalduraywish.com/rafha.html): كانوا يسمونها خط الأنابيب.
+- [طريف](https://northern.naifalduraywish.com/turaif.html): حجر أسود وصقور، وبرد له سجل.
+- [قرى الآبار](https://northern.naifalduraywish.com/old-well-villages.html): كل قرية هنا بدأت من بئر.
+
+## فصول الدليل
+- [الرئيسية](https://northern.naifalduraywish.com/): البداية والخريطة والمواسم
+- [أسئلة عن الحدود الشمالية](https://northern.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
+- [معالم الحدود الشمالية](https://northern.naifalduraywish.com/landmarks.html): 36 معلمًا وحال كل واحد
+- [قبل ما تجي](https://northern.naifalduraywish.com/before.html): 12 نقطة قبل الزيارة
+- [وين تاكل وتتقهوى](https://northern.naifalduraywish.com/eat.html): 59 مكانًا للأكل والقهوة
+- [سفرة الشمال](https://northern.naifalduraywish.com/food.html): 19 صنفًا ومتى تؤكل
+- [الأرض والحجر](https://northern.naifalduraywish.com/history.html): سبعة فصول من الأرض
+- [الزرع والبر](https://northern.naifalduraywish.com/nature.html): 12 حكاية من البر
+- [الجديد والفعاليات](https://northern.naifalduraywish.com/new.html): وش شغال ووش ما أُعلن
+- [الشمال بالأرقام](https://northern.naifalduraywish.com/numbers.html): 12 رقمًا بمصادرها
+- [الصنعة والعادات](https://northern.naifalduraywish.com/people.html): الدحة والسدو والكلمات
+- [الأنبوب](https://northern.naifalduraywish.com/pipe.html): رحلة البرميل من رفحاء لطريف
+- [وش تاخذ معك](https://northern.naifalduraywish.com/products.html): 18 منتجًا ووين تلقاها
+- [المسارات](https://northern.naifalduraywish.com/routes.html): خمس جولات جاهزة
+- [أشياء لا تعرفها](https://northern.naifalduraywish.com/secrets.html): 27 معلومة قصيرة
+- [المجتمع](https://northern.naifalduraywish.com/society.html): الناس والجامعة والكتب
+- [الحكاية](https://northern.naifalduraywish.com/story.html): 25 محطة بمصادرها
+- [الجولة](https://northern.naifalduraywish.com/tour.html): مجسم الأرض من فوق
+- [رحلتك](https://northern.naifalduraywish.com/trip.html): خطة على مقاسك
+- [عن الدليل](https://northern.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور
