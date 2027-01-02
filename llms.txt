@@ -38,7 +38,7 @@
 - [الرئيسية](https://northern.naifalduraywish.com/): البداية والخريطة والمواسم
 - [أسئلة عن الحدود الشمالية](https://northern.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
 - [معالم الحدود الشمالية](https://northern.naifalduraywish.com/landmarks.html): 36 معلمًا وحال كل واحد
-- [قبل ما تجي](https://northern.naifalduraywish.com/before.html): 12 نقطة قبل الزيارة
+- [قبل ما تجي](https://northern.naifalduraywish.com/before.html): البرد والطريق والحدود
 - [وين تاكل وتتقهوى](https://northern.naifalduraywish.com/eat.html): 59 مكانًا للأكل والقهوة
 - [سفرة الشمال](https://northern.naifalduraywish.com/food.html): 19 صنفًا ومتى تؤكل
 - [الأرض والحجر](https://northern.naifalduraywish.com/history.html): سبعة فصول من الأرض
